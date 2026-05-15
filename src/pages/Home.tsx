@@ -1,3 +1,5 @@
+import { Link } from 'react-router-dom';
+
 function Home() {
   return (
     <main className="w-full">
@@ -9,12 +11,16 @@ function Home() {
           Encuentra los lentes perfectos para ti. Atención personalizada y las mejores marcas en un solo lugar.
         </p>
         <div className="flex gap-4 justify-center">
-          <button className="bg-white text-blue-600 font-semibold px-6 py-3 rounded-lg hover:bg-blue-50 transition">
-            Ver Catálogo
-          </button>
-          <button className="border border-white text-white font-semibold px-6 py-3 rounded-lg hover:bg-blue-700 transition">
-            Agendar Hora
-          </button>
+          <Link to="/catalogo">
+            <button className="bg-white text-blue-600 font-semibold px-6 py-3 rounded-lg hover:bg-blue-50 transition">
+              Ver Catálogo
+            </button>
+          </Link>
+          <Link to="/agendar">
+            <button className="border border-white text-white font-semibold px-6 py-3 rounded-lg hover:bg-blue-700 transition">
+              Agendar Hora
+            </button>
+          </Link>
         </div>
       </section>
 

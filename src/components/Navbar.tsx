@@ -6,7 +6,7 @@ function Navbar() {
       
       {/* Logo - Ahora al hacer clic te lleva al Home */}
       <Link to="/" className="flex items-center gap-2">
-        <span className="text-2xl font-bold text-blue-600">👁️ ÓpticaVista</span>
+        <span className="text-2xl font-bold text-blue-600">👁️ ÓpticasTyV</span>
       </Link>
 
       {/* Links - Cambiamos texto por <Link> */}
@@ -20,11 +20,14 @@ function Navbar() {
         <li className="hover:text-blue-600">
           <Link to="/agendar">Agendar Hora</Link>
         </li>
-        <li className="hover:text-blue-600 cursor-pointer">Contacto</li>
+        <li className="hover:text-blue-600">
+        <Link to="/contacto">Contacto</Link></li>
       </ul>
 
       {/* Botones */}
       <div className="flex items-center gap-3">
+        <div></div>
+        <div></div>
         <Link to="/login" className="text-gray-600 hover:text-blue-600 font-medium">
           Iniciar Sesión
         </Link>
